@@ -3,7 +3,7 @@ Scripts that will remove items (from disk) in Sonarr/Radarr after a period of da
 
 I couldn't find a tool that was going to do what I wanted, so I came up with these scripts. You can use the Tag function of Sonarr or Radarr to set an expiration date that will remove the item and unmonitor it. Simply Tag your item in this format: expire-90d
 
-When the script runs it will poll each item looking for that tag. In the example above, anything older that 90 days will be removed.
+When the script runs it will poll each item looking for a tag in that format. In the example above, anything older that 90 days will be removed. The number can be anything up to 365.
 
 The removal is based on the *date the item was added to Sonarr or Radarr*, **not** the original air date of the episode or the release date of the movie.
 
